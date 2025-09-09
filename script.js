@@ -21,7 +21,7 @@ if (localStorage.getItem("theme") === "dark") {
   if (themeToggle) themeToggle.textContent = "☀︎ Light";
 }
 
-// Read More toggle (on single post page)
+// Read More toggle
 const readMoreBtn = document.getElementById("readMoreBtn");
 if (readMoreBtn) {
   readMoreBtn.addEventListener("click", () => {
